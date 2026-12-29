@@ -4,5 +4,5 @@ oncgc⠀⠀♡⠀⠀12/19/25
   <img src="https://i.postimg.cc/kgKG9wWS/Lana-Del-Rey-LDR.gif">
   <p align="center"> 
 <a href="https://sadeness.atabook.org/">新book</a>
-ㅤ<a href="https://fluffle.cc/gspot">rentry</a>
-ㅤ<a href="https://leadnull.straw.page/">straw</a>
+⠀<a href="https://fluffle.cc/gspot">rentry</a>
+⠀<a href="https://leadnull.straw.page/">straw</a>
