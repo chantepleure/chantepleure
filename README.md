@@ -1,5 +1,5 @@
 <p align="center"> 
-oncgcㅤ♡ㅤ12/19/25
+oncgc⠀⠀♡⠀⠀12/19/25
 <p align="center"> 
   <img src="https://i.postimg.cc/kgKG9wWS/Lana-Del-Rey-LDR.gif">
   <p align="center"> 
